@@ -40,3 +40,6 @@
 ### The Whole Network : 
 - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/168bd81a-eda5-4743-a770-599e6fccbc39)
 
+### **Simulation** : 
+- ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/914c6a7d-28c7-448e-aa8a-feb4bf169052)
+- ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/7f6604b3-9035-40d2-b6bb-bea53a8132a6)
