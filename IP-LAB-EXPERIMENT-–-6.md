@@ -2,14 +2,14 @@
 
 ## Creating a Network 
 
-  -- **1)** Attach **4** Routers - Connecting the **Routers** with **Serial Cable**.
-  -- **2)** Attaching **4** Switches - Connecting the **Switches** with **Routers & Laptops** with **Copper Straight-Through Cable**.
-  -- **3)** Attaching **4** Laptops - Connecting the **Laptops** with the **Switches** with **Copper Straight-Through Cable**.
+- **1)** Attach **4** Routers - Connecting the **Routers** with **Serial Cable**.
+- **2)** Attaching **4** Switches - Connecting the **Switches** with **Routers & Laptops** with **Copper Straight-Through Cable**.
+- **3)** Attaching **4** Laptops - Connecting the **Laptops** with the **Switches** with **Copper Straight-Through Cable**.
 
 ### Attaching the above to create a Network 
 - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/3af1e257-172b-4500-9475-b4e60aa89967)
 
-  -- **4)** Configuring **Static Routing** - Assign **IP Address**, **Network**, **Mask**, **Next Hop**.
+- **4)** Configuring **Static Routing** - Assign **IP Address**, **Network**, **Mask**, **Next Hop**.
 
 - **Router - 0** (Connection from Router-0 to **Router-1, Router-2, Router-3** (all other Routers))
   - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/3a2a747f-d621-4ca7-8c95-8f69bc4c0347)
@@ -24,7 +24,7 @@
   - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/39f865d8-5915-44f9-be87-3e4db5ecf0a0)
 
 
-  -- **5)**  All the systems from different networks communicate with each other.
+- **5)**  All the systems from different networks communicate with each other.
 
 
 ### **Simulation** (Laptop-0 to Laptop-1) : 
