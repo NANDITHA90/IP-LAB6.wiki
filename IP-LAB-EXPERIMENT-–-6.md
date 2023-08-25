@@ -22,6 +22,42 @@
 
 5)  All the systems from different networks communicate with each other.
 
+
+### **Simulation** (Laptop-0 to Laptop-1) : 
+- 1) Laptop-0 to Switch-0
+  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/d287818a-d6ee-4565-8b80-70507b79b65b)
+- 2) Switch-0 to Router-0
+  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/d287818a-d6ee-4565-8b80-70507b79b65b)
+- 3) Router-0 to Router-1
+  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/18419fb8-52b5-4c2e-8035-6853efd960ac)
+- 4) Router-1 to Switch-1
+  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/18419fb8-52b5-4c2e-8035-6853efd960ac)
+- 5) Switch-1 to Laptop-1
+  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/e41161ec-1bef-4571-aac2-0f8353b37f21)
+
+- Then it Returns : 
+  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/4a491ffa-4fa5-48d8-ad89-69024df76b52)
+
+
+### **Simulation** (Laptop-1 to Laptop-3) : 
+- 1) Laptop-1 to Switch-1
+  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/9d6f58f4-b1ce-48a8-85a4-be1c692296f4)
+- 2) Switch-1 to Router-1
+  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/9d6f58f4-b1ce-48a8-85a4-be1c692296f4)
+- 3) Router-1 to Router-2
+  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/9d50d840-6500-4270-b2c6-359df1ee5d85)
+- 4) Router-2 to Router-3
+  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/9d50d840-6500-4270-b2c6-359df1ee5d85)
+- 5) Router-3 to Switch-3
+  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/28121539-d6b6-4a87-8c87-234f4fc10cf0)
+- 6) Switch-3 to Laptop-3
+  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/bcee6b81-ede1-4fb9-9858-3c2f7a489b0b)
+
+- Then it Returns :
+  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/8edd2fed-9756-413d-8023-9a4d0e59321c)
+
+
+
 ### Attaching the above to create a Network 
 - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/3af1e257-172b-4500-9475-b4e60aa89967)
 
@@ -40,6 +76,3 @@
 ### The Whole Network : 
 - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/168bd81a-eda5-4743-a770-599e6fccbc39)
 
-### **Simulation** : 
-- ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/914c6a7d-28c7-448e-aa8a-feb4bf169052)
-- ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/7f6604b3-9035-40d2-b6bb-bea53a8132a6)
