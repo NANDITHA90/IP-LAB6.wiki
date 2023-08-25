@@ -5,6 +5,10 @@
 1) Attach **4** Routers - Connecting the **Routers** with **Serial Cable**.
 2) Attaching **4** Switches - Connecting the **Switches** with **Routers & Laptops** with **Copper Straight-Through Cable**.
 3) Attaching **4** Laptops - Connecting the **Laptops** with the **Switches** with **Copper Straight-Through Cable**.
+
+### Attaching the above to create a Network 
+- ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/3af1e257-172b-4500-9475-b4e60aa89967)
+
 4) Configuring **Static Routing** - Assign **IP Address**, **Network**, **Mask**, **Next Hop**.
 
 - **Router - 0** (Connection from Router-0 to **Router-1, Router-2, Router-3** (all other Routers))
@@ -56,10 +60,6 @@
 - Then it Returns :
   - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/8edd2fed-9756-413d-8023-9a4d0e59321c)
 
-
-
-### Attaching the above to create a Network 
-- ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/3af1e257-172b-4500-9475-b4e60aa89967)
 
 ### The ICMP Packet Travels from **LAPTOP-0** to **LAPTOP-1**, **LAPTOP-2**, **LAPTOP-3** :
 - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/819f9d1a-138d-465d-a81c-9a20fa1c43f7) 
