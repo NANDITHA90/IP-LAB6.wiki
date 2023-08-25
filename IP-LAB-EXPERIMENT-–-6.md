@@ -2,10 +2,12 @@
 
 ## Creating a Network :
 
-1) Attach **4** Routers 
-2) Attaching **4** Switches
-3) Attaching **4** Laptops
-4) Configuring **Static Routing**
+1) Attach **4** Routers - Connecting the **Routers** with **Serial Cable**.
+2) Attaching **4** Switches - Connecting the **Switches** with **Routers & Laptops** with **Copper Straight-Through Cable**.
+3) Attaching **4** Laptops - Connecting the **Laptops** with the **Switches** with **Copper Straight-Through Cable**.
+4) Configuring **Static Routing** - Assign IP Address and Next Hop
+  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/3a2a747f-d621-4ca7-8c95-8f69bc4c0347)
+
 5)  All the systems from different networks communicate with each other.
 
 ### Attaching the above to create a Network 
