@@ -53,7 +53,7 @@
 - 4) Router-2 to Router-3
   - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/2b5b2043-0ee5-44e4-8ad8-6c8be0c73f86)
 - 5) Router-3 to Switch-3
-  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/2b5b2043-0ee5-44e4-8ad8-6c8be0c73f86)
+  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/34508cac-b923-48f4-a046-a3ce9e5d4473)
 - 6) Switch-3 to Laptop-3
   - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/b031506b-fbdc-4b1d-a95b-72ae868b092f)
 
