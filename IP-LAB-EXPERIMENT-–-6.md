@@ -51,11 +51,11 @@
 - 3) Router-1 to Router-2
   - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/9d50d840-6500-4270-b2c6-359df1ee5d85)
 - 4) Router-2 to Router-3
-  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/9d50d840-6500-4270-b2c6-359df1ee5d85)
+  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/2b5b2043-0ee5-44e4-8ad8-6c8be0c73f86)
 - 5) Router-3 to Switch-3
-  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/28121539-d6b6-4a87-8c87-234f4fc10cf0)
+  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/2b5b2043-0ee5-44e4-8ad8-6c8be0c73f86)
 - 6) Switch-3 to Laptop-3
-  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/bcee6b81-ede1-4fb9-9858-3c2f7a489b0b)
+  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/b031506b-fbdc-4b1d-a95b-72ae868b092f)
 
 - Then it Returns :
   - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/8edd2fed-9756-413d-8023-9a4d0e59321c)
