@@ -5,8 +5,20 @@
 1) Attach **4** Routers - Connecting the **Routers** with **Serial Cable**.
 2) Attaching **4** Switches - Connecting the **Switches** with **Routers & Laptops** with **Copper Straight-Through Cable**.
 3) Attaching **4** Laptops - Connecting the **Laptops** with the **Switches** with **Copper Straight-Through Cable**.
-4) Configuring **Static Routing** - Assign IP Address and Next Hop
+4) Configuring **Static Routing** - Assign **IP Address**, **Network**, **Mask**, **Next Hop**.
+
+- **Router - 0** (Connection from Router-0 to **Router-1, Router-2, Router-3** (all other Routers))
   - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/3a2a747f-d621-4ca7-8c95-8f69bc4c0347)
+
+- **Router - 1** (Connection from Router-1 to **Router-0, Router-2, Router-3** (all other Routers))
+  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/95c77f4d-ce3f-43d3-9350-79d89abe925e)
+
+- **Router - 2** (Connection from Router-2 to **Router-0, Router-1, Router-3** (all other Routers))
+  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/5e30aa2b-0152-4497-9e0e-88de18905093)
+
+- **Router - 3** (Connection from Router-3 to **Router-0, Router-1, Router-2** (all other Routers))
+  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/39f865d8-5915-44f9-be87-3e4db5ecf0a0)
+
 
 5)  All the systems from different networks communicate with each other.
 
